@@ -1,0 +1,26 @@
+.chat-footer-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  background-color: #ededed;
+  height: 67px;
+  width: 100%;
+  box-sizing: border-box;
+  /* sticky footer */
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+}
+
+.search-bar {
+  flex: 1;
+  border: none;
+  height: 45px;
+  outline: none;
+  padding-left: 10px;
+  border-radius: 20px;
+  font-size: 17px;
+  background-color: white;
+}
